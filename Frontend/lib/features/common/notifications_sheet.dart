@@ -114,7 +114,7 @@ class NotificationsSheet extends ConsumerWidget {
                             ),
                             Text(
                               totalAlerts == 0
-                                  ? 'Bạn đã cập nhật hết lịch trình'
+                                  ? 'Bạn đã cập nhật hết lịch '
                                   : '$totalAlerts mục cần lưu ý',
                               style: TextStyle(fontSize: 12, color: context.textSecondary),
                             ),
